@@ -38,7 +38,7 @@ Here's an example of the expected format, which you can use as inspiration, just
 		response_b = "Contain them and attempt to destroy them",
 		response_c = "Study and understand them before confining them",
 		response_d = "Make them appear in the light",
-	},
+	}
 ]
 ```
 **A minimum of 3 questions is required, otherwise the addon will generate an LUA error,** <br>
